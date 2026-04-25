@@ -1,4 +1,4 @@
-# Arun Prajapati Portfolio
+# Arun-Portfolio-website
 
 A React and Vite portfolio site focused on Arun Prajapati's data science and data analytics work.
 
