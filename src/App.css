@@ -1,0 +1,30 @@
+.app {
+  position: relative;
+  min-height: 100vh;
+  isolation: isolate;
+}
+
+main {
+  position: relative;
+  z-index: 1;
+}
+
+.main-content {
+  opacity: 0;
+  transition: opacity 0.8s ease;
+}
+
+.main-content::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 12% 18%, rgba(164, 72, 72, 0.12), transparent 22%),
+    radial-gradient(circle at 86% 12%, rgba(213, 139, 131, 0.12), transparent 18%);
+}
+
+.main-content.visible {
+  opacity: 1;
+}
